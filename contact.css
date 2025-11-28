@@ -1,0 +1,163 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 100px;
+    background: #edecea;
+}
+.logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-left: -60px;
+    color: #171515;
+}
+
+span {
+    color: #7ec219;
+}
+
+.navbar {
+    position: relative;
+    display: flex;
+}
+
+.navbar a {
+    font-size: 1rem;
+    padding: 10px 20px;
+    font-weight: 550;
+    color: black;
+}
+
+.navbar a:hover {
+    color: #7ec219;
+}
+
+/* Main Title */
+.title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 40px;
+    color: #333;
+}
+
+/* Contact Info */
+.contact-info p {
+    margin-top: 20px;
+    font-size: 20px;
+    text-align: center;
+    line-height: 35px;
+    color: #444;
+}
+
+/* Contact Form */
+.form-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+form {
+    width: 450px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+label {
+    font-size: 15px;
+    color: #444;
+    margin-top: 10px;
+    display: block;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #7ec219;
+    outline: none;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    background: #7ec219;
+    color: #fff;
+    border: none;
+    font-size: 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #adc982;
+}
+
+.button {
+    display: flex;
+    gap: 15px;
+}
+
+.button a {
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    border: 2px solid #7ec219;
+}
+
+.button .signin {
+    background: transparent;
+    color: #333;
+}
+
+.button .signin:hover {
+    background: #7ec219;
+    color: white;
+}
+
+.button .signup {
+    background: #7ec219;
+    color: white;
+}
+
+.button .signup:hover {
+    background: #608f14;
+}

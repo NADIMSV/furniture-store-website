@@ -1,0 +1,157 @@
+* {
+     text-decoration: none; 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #f7f2ea;
+   
+}
+section{
+    padding: 50px 10%;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 100px;
+    background: #edecea;
+}
+.logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-left: -60px;
+    color: #171515;
+}
+
+span {
+    color: #7ec219;
+}
+
+.navbar {
+    position: relative;
+    display: flex;
+}
+
+.navbar a {
+    font-size: 1rem;
+    padding: 10px 20px;
+    font-weight: 550;
+    color: black;
+}
+
+.navbar a:hover {
+    color: #7ec219;
+}
+
+
+.product-section {
+    padding: 150px 10%;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.product-image img {
+    width: 420px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.product-details {
+    max-width: 500px;
+}
+
+.product-details h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.short-desc {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #b35400;
+    margin-bottom: 20px;
+}
+
+.features li {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 18px;
+    background: #7ec219;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 15px;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background: #8fc53d;
+}
+
+.btn.back {
+    background: #444;
+}
+
+.btn.back:hover {
+    background: #222;
+}
+
+.button {
+    display: flex;
+    gap: 15px;
+}
+
+.button a {
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    border: 2px solid #7ec219;
+}
+
+.button .signin {
+    background: transparent;
+    color: #333;
+}
+
+.button .signin:hover {
+    background: #7ec219;
+    color: white;
+}
+
+.button .signup {
+    background: #7ec219;
+    color: white;
+}
+
+.button .signup:hover {
+    background: #608f14;
+}
+
+
